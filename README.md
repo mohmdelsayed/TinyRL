@@ -512,3 +512,4 @@ This project is licensed under the MIT License—see the [LICENSE](LICENSE) file
 
 - TinyRL's autograd design is inspired by TinyGrad/PyTorch's automatic differentiation systems
 - Stream-X algorithms are based on [Streaming Deep Reinforcement Learning](https://arxiv.org/abs/2410.14606)
+- We thank Khurram Javed, Adrian Orenstein, and Kris De Asis for testing an early version of the library and for providing helpful feedback.
