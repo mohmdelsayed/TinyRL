@@ -1,0 +1,81 @@
+site_name: TinyRL
+site_url: https://mohmdelsayed.github.io/TinyRL/docs/
+docs_dir: docs
+
+nav:
+  - Home: index.md
+  - Build & Config: build.md
+  - Components:
+    - Tensor Operations: tensor.md
+    - Automatic Differentiation: autograd.md
+    - Neural Networks: nn.md
+    - Optimizers: optimizers.md
+    - Reinforcement Learning: rl.md
+  - ESP32 / Embedded: esp32.md
+  - Testing: tests.md
+  - Python Bindings: python_bindings.md
+  - Examples: examples.md
+  - API Reference: api.md
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    # - navigation.tabs
+    # - navigation.tabs.sticky
+    - navigation.sections
+    - toc.integrate
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)" 
+      scheme: slate
+      primary: teal
+      accent: light green
+      toggle:
+        icon: material/lightbulb
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)" 
+      scheme: default
+      primary: green
+      accent: deep orange
+      toggle:
+        icon: material/lightbulb-outline
+        name: Switch to dark mode
+plugins:
+  - search
+
+#adding git repo
+repo_url: https://github.com/mohmdelsayed/TinyRL
+repo_name: mohmdelsayed/TinyRL
+
+#markdown_extensions 
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - admonition
+  - pymdownx.arithmatex:
+      generic: true
+  - footnotes
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.mark
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+copyright: |
+  &copy; 2026 <a href="https://github.com/mohmdelsayed"  target="_blank" rel="noopener">Mohamed Elsayed</a>

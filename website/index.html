@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5, user-scalable=yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>TinyRL – Real-Time Deep RL That Fits in Small Devices</title>
+  <meta name="description" content="TinyRL: header-only C++ tensors, autograd, neural nets & streaming deep RL (stream‑x: StreamAC/StreamQ/StreamSARSA) for real-time & embedded systems." />
+  <meta name="author" content="Mohamed Elsayed" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" href="styles.css?v=20" as="style" />
+  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="apple-touch-icon" href="logo.svg" />
+  <link rel="preload" href="logo.svg" as="image" />
+  <meta property="og:title" content="TinyRL – Real-Time Deep RL That Fits in Small Devices" />
+  <meta property="og:description" content="Header-only C++ tensors, autograd, neural nets & streaming reinforcement learning for microcontrollers and real-time systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mohmdelsayed.github.io/TinyRL/" />
+  <meta property="og:image" content="https://mohmdelsayed.github.io/TinyRL/logo.svg" />
+  <meta name="theme-color" content="#0b1115">
+  <link rel="canonical" href="https://mohmdelsayed.github.io/TinyRL/" />
+  <link rel="alternate" href="https://mohmdelsayed.github.io/TinyRL/docs/" title="TinyRL Documentation" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "TinyRL",
+    "url": "https://github.com/mohmdelsayed/TinyRL",
+    "codeRepository": "https://github.com/mohmdelsayed/TinyRL",
+    "programmingLanguage": ["C++", "Python"],
+    "license": "https://opensource.org/licenses/MIT",
+    "description": "Minimal header-only C++ deep learning & reinforcement learning framework for embedded systems and microcontrollers.",
+    "keywords": ["C++", "reinforcement learning", "deep learning", "autograd", "embedded AI", "ESP32", "streaming RL", "real-time ML"],
+    "creator": {"@type":"Person", "name":"Mohamed Elsayed"},
+    "dateModified": "2025-01-20",
+    "maintainer": {"@type":"Person", "name":"Mohamed Elsayed"},
+    "offers": {
+      "@type": "Offer",
+      "name": "Priority Support Subscription",
+      "description": "Commercial priority engineering & research support for TinyRL deployments (response SLAs, design reviews, embedded optimization, streaming RL tuning). Core library remains MIT & free.",
+      "price": "10000",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    "sameAs": [
+      "https://mohmdelsayed.github.io/TinyRL/",
+      "https://mohmdelsayed.github.io/TinyRL/docs/",
+      "https://github.com/mohmdelsayed/TinyRL"
+    ]
+  }
+  </script>
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TinyRL – Real-Time Deep RL for Embedded Systems" />
+  <meta name="twitter:description" content="Header-only C++ deep learning & streaming RL framework for microcontrollers and real-time systems." />
+  <meta name="twitter:image" content="https://mohmdelsayed.github.io/TinyRL/logo.svg" />
+  <script defer src="script.js?v=4"></script>
+  <noscript>
+    <style>
+      .feature-card, .example-item, .qs-block, .stream-feature, .deployment-tier { opacity: 1 !important; transform: none !important; animation: none !important; }
+      .scroll-indicator { display: none; }
+    </style>
+  </noscript>
+  <script>
+    // Feature detect background-clip:text support; add fallback class if missing
+    (function(){
+      const el = document.createElement('span');
+      el.style.cssText='background-image:linear-gradient(red,blue);-webkit-background-clip:text;color:transparent;';
+      if(!(el.style.webkitBackgroundClip==='text' || el.style.backgroundClip==='text')) {
+        document.documentElement.classList.add('no-bgclip');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="inner">
+      <a href="#" class="logo-group" aria-label="TinyRL Home">
+        <img src="logo.svg" class="logo" alt="TinyRL Logo" loading="eager" width="34" height="34" fetchpriority="high" />
+        <span class="brand">TinyRL</span>
+      </a>
+      <nav id="siteNav" class="main-nav" aria-label="Primary navigation" role="navigation">
+        <a href="#features" aria-label="View key features">Features</a>
+        <a href="#examples" aria-label="View code examples">Examples</a>
+        <a href="#streaming" aria-label="Learn about streaming reinforcement learning">Streaming&nbsp;RL</a>
+        <a href="#embedded" aria-label="Embedded deployment information">Embedded</a>
+        <a href="https://mohmdelsayed.github.io/TinyRL/docs/" class="button small">Docs</a>
+        <a href="https://github.com/mohmdelsayed/TinyRL" class="icon-link" aria-label="GitHub" rel="noopener noreferrer" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.6-.3-5.3-1.3-5.3-5.8 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.8 1 .8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2-1.3 2.8-1 2.8-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 4.5-2.7 5.5-5.3 5.8.4.3.8.9.8 1.9v2.9c0 .3.2.7.8.6 4.7-1.6 7.9-5.9 7.9-10.9C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span class="icon-link-text">GitHub</span>
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-controls="siteNav" aria-expanded="false" aria-haspopup="true">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- Mobile nav overlay for better UX -->
+  <div id="navOverlay" class="nav-overlay" aria-hidden="true"></div>
+  <main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-heading" role="banner">
+    <div class="inner grid">
+    <div class="hero-copy">
+  <h1 id="hero-heading"><span class="gradient">Real-Time Deep RL</span> That Fits in Small Devices</h1>
+  <p class="tagline">Purpose-built for streaming deep reinforcement learning on resource-constrained devices like microcontrollers. Zero dependencies, real-time learning, production-ready.</p>
+        <div class="cta-row">
+          <a href="https://github.com/mohmdelsayed/TinyRL" class="button primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.6-.3-5.3-1.3-5.3-5.8 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.8 1 .8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2-1.3 2.8-1 2.8-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 4.5-2.7 5.5-5.3 5.8.4.3.8.9.8 1.9v2.9c0 .3.2.7.8.6 4.7-1.6 7.9-5.9 7.9-10.9C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            Star on GitHub
+          </a>
+          <a href="https://mohmdelsayed.github.io/TinyRL/docs/" class="button secondary">Read the Docs →</a>
+        </div>
+        <div class="meta">
+          <span>⚡ Header-only</span>
+          <span>🧠 Autograd</span>
+          <span>🎯 Streaming RL</span>
+          <span>🪶 Embedded-ready</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-header">
+            <span class="code-dot"></span>
+            <span class="code-dot"></span>
+            <span class="code-dot"></span>
+            <span class="code-title">main.cpp</span>
+          </div>
+<pre><code class="code-sample">// TinyRL minimal MLP example
+
+int batch_size = 1;
+nn::Sequential model;
+model.add(nn::Linear(10, 64));
+model.add(nn::LayerNorm());
+model.add(nn::ReLU());
+model.add(nn::Linear(64, 1));
+
+ag::SGD opt(0.01f);
+opt.add_parameters(model.layers());
+
+ag::Tensor x(ag::Matrix::Random(batch_size,10));
+ag::Tensor y(ag::Matrix::Random(batch_size,1));
+
+auto pred = model.forward(x);
+auto loss = ag::sum(ag::pow(pred - y, 2.0f)) / batch_size;
+opt.zero_grad();
+loss.backward();
+opt.step();</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <span>Scroll</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </div>
+  </section>
+
+  <section id="features" class="section features" aria-labelledby="features-heading">
+    <div class="inner">
+  <h2 id="features-heading">Built <span class="gradient">Different</span></h2>
+  <p>All ML frameworks are built for batch learning that assume abundant compute and memory. TinyRL assumes neither.</p>
+      <div class="cards-grid">
+        <div class="feature-card">
+          <h3><span class="feature-icon">⚡</span> Header-Only</h3>
+          <p>Zero dependencies. Include and compile.</p>
+        </div>
+        <div class="feature-card">
+          <h3><span class="feature-icon">🧠</span> Autograd</h3>
+          <p>Dynamic graphs with reverse-mode autodiff.</p>
+        </div>
+        <div class="feature-card">
+          <h3><span class="feature-icon">🎯</span> Streaming RL</h3>
+          <p>Learn from each experience. No replay buffers.</p>
+        </div>
+        <div class="feature-card">
+          <h3><span class="feature-icon">🔬</span> Embedded</h3>
+          <p>Train on 520KB RAM with real-time guarantees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="section examples" aria-labelledby="examples-heading">
+    <div class="inner">
+  <h2 id="examples-heading" class="examples-heading">Code <span class="gradient">Examples</span></h2>
+      <div class="example-grid">
+        <div class="example-item">
+          <h4>Autograd</h4>
+<pre><code>// Forward + backward
+ag::Tensor a(ag::Matrix::Random(4,4));
+ag::Tensor b(ag::Matrix::Random(4,4));
+auto c = ag::sum(ag::pow(a * b, 2.f));
+c.backward();
+</code></pre>
+        </div>
+        <div class="example-item">
+          <h4>Deep Learning Layers</h4>
+<pre><code>nn::Sequential net;
+net.add(nn::Linear(4,8));
+net.add(nn::ReLU());
+net.add(nn::Linear(8,2));
+
+ag::Tensor x(ag::Matrix::Random(16,4));
+auto y = net.forward(x);
+</code></pre>
+        </div>
+        <div class="example-item">
+          <h4>Streaming Deep RL Loop</h4>
+<pre><code>Env env;
+StreamingAgent agent(cfg);
+while(env.running()) {
+  auto s = env.state();
+  auto a = agent.act(s);
+  auto [s_prime, r, done] = env.step(a);
+  agent.update(s,a,r,s_prime,done);
+}
+</code></pre>
+        </div>
+      </div>
+      <a href="https://github.com/mohmdelsayed/TinyRL/tree/main/examples" class="inline-link">Explore more in examples/ on GitHub →</a>
+    </div>
+  </section>
+
+
+
+  <section id="streaming" class="section streaming" aria-labelledby="streaming-heading">
+    <div class="inner">
+  <h2 id="streaming-heading">Learn from experience <span class="gradient">in real-time</span></h2>
+  <p>Traditional deep RL stores millions of transitions and learns in batches—impossible on resource-constrained devices like microcontrollers. TinyRL updates the policy <em>as experience arrives</em>, one step at a time. The <strong>stream-x</strong> algorithms allows for learning without batch updates or replay buffers. This way we can have algorithms that learn from experience as soon as new data arrives allowing for real-time adaptation. <a href="https://arxiv.org/abs/2410.14606" target="_blank" rel="noopener noreferrer">→ Read the paper</a></p>
+      <div class="streaming-features">
+        <div class="stream-feature">
+          <h4>🌊 One-Shot</h4>
+          <p>Use each transition once. No storage needed.</p>
+        </div>
+        <div class="stream-feature">
+          <h4>🛡️ Stable</h4>
+          <p>Normalization prevents divergence.</p>
+        </div>
+        <div class="stream-feature">
+          <h4>⚡ O(1)</h4>
+          <p>Fixed memory and compute per step.</p>
+        </div>
+        <div class="stream-feature">
+          <h4>🔁 Extensible</h4>
+          <p>Works with any TD method.</p>
+        </div>
+      </div>
+      <a href="https://mohmdelsayed.github.io/TinyRL/docs/rl/" class="inline-link">Explore streaming algorithms →</a>
+    </div>
+  </section>
+
+  <section id="embedded" class="section embedded alt" aria-labelledby="embedded-heading">
+    <div class="inner">
+  <h2 id="embedded-heading">Same Code, <span class="gradient">Any Device</span></h2>
+  <p>Write once, deploy anywhere—from microcontrollers (e.g., ESP32) to single-board computers (e.g., Raspberry Pi).</p>
+      
+      <div class="deployment-spectrum">
+        <div class="deployment-tier">
+          <h4>🔬 Bare Metal</h4>
+          <p><strong>520KB RAM.</strong> ESP32, STM32, Arduino.</p>
+          <ul class="micro-features">
+            <li>Minimal memory footprint</li>
+            <li>Optimized streaming deep RL algorithms</li>
+          </ul>
+        </div>
+        
+        <div class="deployment-tier">
+          <h4>📱 Edge Linux</h4>
+          <p><strong>Full autograd.</strong> Pi, Jetson, ARM64.</p>
+          <ul class="edge-features">
+            <li>On-device learning where data is streamed</li>
+            <li>Privacy-preserving where we do not have to store any data</li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="https://github.com/mohmdelsayed/TinyRL/tree/main/examples/stream_x_esp32" class="inline-link">View embedded examples →</a>
+    </div>
+  </section>
+
+  <section class="section cta-final" aria-labelledby="cta-heading">
+    <div class="inner center">
+  <h2 id="cta-heading">Start Building in <span class="gradient">5 Minutes</span></h2>
+  <p>Clone the repo, include the header, run an example. That's it. MIT-licensed, well-tested, and actively maintained.</p>
+      <div class="cta-row">
+        <a href="https://github.com/mohmdelsayed/TinyRL" class="button primary large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.6-.3-5.3-1.3-5.3-5.8 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.8 1 .8-.2 1.6-.3 2.4-.3s1.6.1 2.4.3c2-1.3 2.8-1 2.8-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 4.5-2.7 5.5-5.3 5.8.4.3.8.9.8 1.9v2.9c0 .3.2.7.8.6 4.7-1.6 7.9-5.9 7.9-10.9C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          Get Started
+        </a>
+  <a href="https://mohmdelsayed.github.io/TinyRL/docs/" class="button secondary large">Documentation →</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="inner footer-grid">
+      <div class="footer-brand">
+        <div class="logo-group" style="margin-bottom: 1rem;">
+          <img src="logo.svg" class="logo" alt="TinyRL Logo" width="28" height="28" />
+          <span class="brand">TinyRL</span>
+        </div>
+        <p class="dim">Real-time deep RL for small devices.</p>
+        <p class="dim" style="margin-top: 1rem;">MIT License © 2025</p>
+      </div>
+      <div>
+        <h4>Documentation</h4>
+        <ul>
+          <li><a href="https://mohmdelsayed.github.io/TinyRL/docs/">Getting Started</a></li>
+          <li><a href="https://mohmdelsayed.github.io/TinyRL/docs/api/">API Reference</a></li>
+          <li><a href="https://mohmdelsayed.github.io/TinyRL/docs/examples/">Examples</a></li>
+          <li><a href="https://mohmdelsayed.github.io/TinyRL/docs/rl/">Streaming RL</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="https://github.com/mohmdelsayed/TinyRL">GitHub Repository</a></li>
+          <li><a href="https://github.com/mohmdelsayed/TinyRL/issues">Issue Tracker</a></li>
+          <li><a href="https://github.com/mohmdelsayed/TinyRL/blob/main/CONTRIBUTING.md">Contributing</a></li>
+          <li><a href="https://github.com/mohmdelsayed/TinyRL/blob/main/LICENSE">License</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://github.com/mohmdelsayed/TinyRL/discussions">Discussions</a></li>
+          <li><a href="https://github.com/mohmdelsayed/TinyRL/releases">Releases</a></li>
+          <li><a href="https://github.com/mohmdelsayed">Author</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

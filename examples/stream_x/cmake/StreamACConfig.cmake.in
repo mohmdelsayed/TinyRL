@@ -1,0 +1,8 @@
+@PACKAGE_INIT@
+
+# Find AutoGrad dependency
+find_dependency(AutoGrad REQUIRED)
+
+include("${CMAKE_CURRENT_LIST_DIR}/StreamACTargets.cmake")
+
+check_required_components(StreamAC)
