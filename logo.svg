@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 40 40"
+   fill="none"
+   version="1.1"
+   id="svg24"
+   sodipodi:docname="logo.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview24"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="8.1282843"
+     inkscape:cx="19.130729"
+     inkscape:cy="18.700133"
+     inkscape:window-width="1440"
+     inkscape:window-height="763"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg24" />
+  <defs
+     id="defs2">
+    <linearGradient
+       id="grad"
+       x1="0%"
+       y1="0%"
+       x2="100%"
+       y2="100%">
+      <stop
+         offset="0%"
+         style="stop-color:#14cbaa;stop-opacity:1"
+         id="stop1" />
+      <stop
+         offset="100%"
+         style="stop-color:#0d9488;stop-opacity:1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       id="grad-9"
+       x1="17.5"
+       y1="25.5"
+       x2="22.5"
+       y2="30.5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-12.319885,0.0135193)">
+      <stop
+         offset="0%"
+         style="stop-color:#14cbaa;stop-opacity:1"
+         id="stop1-7" />
+      <stop
+         offset="100%"
+         style="stop-color:#0d9488;stop-opacity:1"
+         id="stop2-0" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad-9"
+       id="linearGradient26"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-50.308932,-47.999457)"
+       x1="17.5"
+       y1="25.5"
+       x2="22.5"
+       y2="30.5" />
+    <linearGradient
+       id="grad-4"
+       x1="17.5"
+       y1="19.5"
+       x2="22.5"
+       y2="24.5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(11.684799,2.0248032)">
+      <stop
+         offset="0%"
+         style="stop-color:#14cbaa;stop-opacity:1"
+         id="stop1-6" />
+      <stop
+         offset="100%"
+         style="stop-color:#0d9488;stop-opacity:1"
+         id="stop2-03" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad-4"
+       id="linearGradient37"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-30.366128,-38.56687)"
+       x1="17.5"
+       y1="19.5"
+       x2="22.5"
+       y2="24.5" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad"
+       id="linearGradient19"
+       x1="6.4065697"
+       y1="29.283994"
+       x2="20.267987"
+       y2="43.145412"
+       gradientTransform="scale(1.4960919,0.66840815)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad"
+       id="linearGradient20"
+       x1="17.5"
+       y1="19.5"
+       x2="22.5"
+       y2="24.5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-40.438943,-45.136687)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad-4"
+       id="linearGradient49"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-30.366132,-45.117188)"
+       x1="17.5"
+       y1="19.5"
+       x2="22.5"
+       y2="24.5" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad"
+       id="linearGradient52"
+       x1="17.5"
+       y1="19.5"
+       x2="22.5"
+       y2="24.5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-40.438943,-38.754185)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad"
+       id="linearGradient53"
+       x1="17.5"
+       y1="25.5"
+       x2="22.5"
+       y2="30.5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-40.438943,-38.371681)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#grad"
+       id="linearGradient55"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(-40.438944,-51.519192)"
+       x1="17.5"
+       y1="19.5"
+       x2="22.5"
+       y2="24.5" />
+  </defs>
+  <!-- Neural network nodes -->
+  <!-- Connections -->
+  <!-- RL symbol -->
+  <!-- Microcontroller/chip outline -->
+  <rect
+     x="1"
+     y="1"
+     width="38"
+     height="38"
+     rx="4"
+     stroke="#14cbaa"
+     stroke-width="1"
+     fill="none"
+     opacity="0.3"
+     id="rect20" />
+  <circle
+     cx="-20.438944"
+     cy="-16.754185"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle7"
+     style="fill:url(#linearGradient52)"
+     transform="scale(-1)" />
+  <circle
+     cx="-10.366129"
+     cy="-16.56687"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle7-2"
+     style="fill:url(#linearGradient37)"
+     transform="scale(-1)" />
+  <circle
+     cx="-20.438944"
+     cy="-10.371681"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle8"
+     style="fill:url(#linearGradient53)"
+     transform="scale(-1)" />
+  <g
+     stroke="url(#grad)"
+     stroke-width="1.5"
+     opacity="0.6"
+     fill="none"
+     id="g19-7"
+     style="stroke:url(#linearGradient19)"
+     transform="translate(-0.13410016,-11.853751)" />
+  <circle
+     cx="-20.438944"
+     cy="-23.136688"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle7-6"
+     style="fill:url(#linearGradient20)"
+     transform="scale(-1)" />
+  <circle
+     cx="-20.438944"
+     cy="-29.519192"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle7-6-9"
+     style="fill:url(#linearGradient55)"
+     transform="scale(-1)" />
+  <circle
+     cx="-10.366129"
+     cy="-23.117189"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle7-2-2"
+     style="fill:url(#linearGradient49)"
+     transform="scale(-1)" />
+  <circle
+     cx="-30.308931"
+     cy="-19.999458"
+     r="2.5"
+     fill="url(#grad)"
+     id="circle8-3-2"
+     style="fill:url(#linearGradient26)"
+     transform="scale(-1)" />
+</svg>

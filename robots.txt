@@ -1,0 +1,37 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohmdelsayed.github.io/TinyRL/sitemap.xml
+
+# Optimization
+Crawl-delay: 1
+
+# Allow common bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# Block aggressive crawlers that might overload the server
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Crawl-delay: 10
+Sitemap: https://mohmdelsayed.github.io/TinyRL/docs/sitemap.xml
