@@ -492,11 +492,10 @@ If you use TinyRL in your research, please cite:
 ```bibtex
 @software{TinyRL2026,
   author       = {Elsayed, Mohamed},
-  title        = {{TinyRL: Minimal C++ Deep Learning for Real-Time Reinforcement Learning}},
+  title        = {{TinyRL: Real-Time Deep RL That Fits in Small Devices}},
   year         = {2026},
   publisher    = {GitHub},
   url          = {https://github.com/mohmdelsayed/TinyRL},
-  note         = {Header-only C++ framework for streaming deep RL on embedded systems}
 }
 ```
 
