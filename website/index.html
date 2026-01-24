@@ -182,7 +182,7 @@ opt.step();</code></pre>
         </div>
         <div class="feature-card">
           <h3><span class="feature-icon">🔬</span> Embedded</h3>
-          <p>Train on 520KB RAM with real-time guarantees.</p>
+          <p>Train on tiny devices with real-time guarantees.</p>
         </div>
       </div>
     </div>
@@ -234,7 +234,7 @@ while(env.running()) {
   <section id="streaming" class="section streaming" aria-labelledby="streaming-heading">
     <div class="inner">
   <h2 id="streaming-heading">Learn from experience <span class="gradient">in real-time</span></h2>
-  <p>Traditional deep RL stores millions of transitions and learns in batches—impossible on resource-constrained devices like microcontrollers. TinyRL updates the policy <em>as experience arrives</em>, one step at a time. The <strong>stream-x</strong> algorithms allows for learning without batch updates or replay buffers. This way we can have algorithms that learn from experience as soon as new data arrives allowing for real-time adaptation. <a href="https://arxiv.org/abs/2410.14606" target="_blank" rel="noopener noreferrer">→ Read the paper</a></p>
+  <p>Traditional deep RL agents rely on storing millions of transitions and performing costly batch updates, an approach that is impractical on resource-constrained devices. In contrast, streaming deep RL agents learn <em>as data arrives</em>, one transition at a time. TinyRL, built around the stream-x algorithms, enables agents on small devices to adapt in real time and learn from new data immediately. <a href="https://arxiv.org/abs/2410.14606" target="_blank" rel="noopener noreferrer">→ Read the paper</a></p>
       <div class="streaming-features">
         <div class="stream-feature">
           <h4>🌊 One-Shot</h4>
@@ -265,19 +265,19 @@ while(env.running()) {
       <div class="deployment-spectrum">
         <div class="deployment-tier">
           <h4>🔬 Bare Metal</h4>
-          <p><strong>520KB RAM.</strong> ESP32, STM32, Arduino.</p>
+          <p><strong>Microcontrollers.</strong> ESP32, STM32, Arduino, etc.</p>
           <ul class="micro-features">
             <li>Minimal memory footprint</li>
-            <li>Optimized streaming deep RL algorithms</li>
+            <li>Optimized learning algorithms</li>
           </ul>
         </div>
         
         <div class="deployment-tier">
           <h4>📱 Edge Linux</h4>
-          <p><strong>Full autograd.</strong> Pi, Jetson, ARM64.</p>
+          <p><strong>SoC.</strong> Raspberry Pi, Jetson, etc.</p>
           <ul class="edge-features">
-            <li>On-device learning where data is streamed</li>
-            <li>Privacy-preserving where we do not have to store any data</li>
+            <li>On-device real-time learning</li>
+            <li>Privacy-preserving where no data is stored</li>
           </ul>
         </div>
       </div>
