@@ -51,8 +51,6 @@ jobs:
           # Docs under /docs
           mkdir -p _publish/docs
           cp -r _site_tmp/* _publish/docs/
-          # No custom domain (project page). Ensure no stale CNAME
-          rm -f _publish/CNAME
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
